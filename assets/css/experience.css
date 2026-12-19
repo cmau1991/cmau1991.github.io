@@ -192,6 +192,7 @@
    Carry the slate panels under the menu so they reach the left edge. */
 @media (min-width: 1200px) and (max-width: 1600px) {
   .about-band, .skills-band, .experience-now, .credentials-top, .areas-band { box-shadow: -160px 0 0 var(--panel); }
+  .experience, .credentials, .areas { overflow: visible; }
 }
 /* Solid side menu buttons so they stay visible over the slate panels */
 @media (min-width: 1200px) {
