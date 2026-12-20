@@ -19,6 +19,7 @@ const PORTFOLIO_GROUPS = {
 const PORTFOLIO_ITEMS = [
   {"title": "ITIL AI Governance (Version 5)", "by": "PeopleCert", "date": "Sep 2026", "group": "ai", "image": "itil.jpg", "verify": "https://badges.peoplecert.org/Badge/en/2/1F4A6C5C-BCF9-4458-9011-1B8E5FEEE956"},
   {"title": "PRINCE2 Practitioner", "by": "PeopleCert", "date": "Aug 2023", "group": "ops", "image": "p2p.jpg"},
+  {"title": "Level Five System Administrator", "by": "MasterControl", "date": "Jun 2023", "group": "ops", "image": "l5.jpg"},
   {"title": "PRINCE2 Risk Manager", "by": "PeopleCert", "date": "May 2025", "group": "ops", "image": "p2rm.jpg", "verify": "https://badges.peoplecert.org/Badge/en/2/0AD9570B-CDB5-46DE-941E-BE6C1465BE7C"},
   {"title": "AI in ITSM", "by": "PeopleCert", "date": "Jun 2024", "group": "ai", "image": "itsm.jpg", "verify": "https://badges.peoplecert.org/Badge/en/2/8405881B-6DF1-4C2A-91E4-1F602BD40ACD"},
   {"title": "McKinsey Forward Program", "by": "McKinsey & Company", "date": "Dec 2024", "group": "lead", "image": "mck.jpg"},
